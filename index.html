@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visione Blu S.R.L.S.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    font-family: 'Urbanist', sans-serif;
+    background: #ffffff;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+    text-align: center;
+  }
+
+  .container {
+    max-width: 600px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+  }
+
+  .info {
+    font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+    font-weight: 400;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    letter-spacing: 0.01em;
+  }
+
+  .status {
+    font-size: clamp(1rem, 3vw, 1.25rem);
+    font-weight: 500;
+    color: #333;
+    position: relative;
+    display: inline-block;
+  }
+
+  .status::after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 2px;
+    background: #1a1a1a;
+    margin: 18px auto 0;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Visione Blu S.R.L.S.</h1>
+    <p class="info">
+      Via Sarzanello 370, Sarzana (SP) 19038<br>
+      P.IVA 01606730115
+    </p>
+    <p class="status">Sito in allestimento</p>
+  </div>
+</body>
+</html>
